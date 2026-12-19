@@ -120,3 +120,15 @@ Research date: Sept 18 2026. **Caveat: almost all specific 2026-27 NYE lineups/p
 7. Omoide Yokocho, Nonbei Yokocho, Ebisu Yokocho, Ni-chome bar list, Sankaku Chitai — not independently searched.
 8. All-night train service on NYE 2026, exact taxi fares, coat-check/smoking/photo policy per venue, Ichiran 24h branch list, Tsukiji/Toyosu dawn sushi options — general knowledge only, unverified against live 2026 sources.
 9. Zouk Tokyo, Camelot, Enter Shibuya, Warp Shinjuku — status/existence not verified (Vision and Contact confirmed closed 2022; these others may also be stale listings).
+
+---
+
+## Dec 18 2026 check: Public Public, Spotify O-East, Lion/ENTER, Saloon, Circus (non-NYE)
+None of these five publish VIP table / bottle pricing anywhere (official or reseller). All are music-first venues, not bottle-service clubs.
+
+- **PUBLIC PUBLIC** (Takara Bldg B1, 1-13-2 Dogenzaka; ~80 cap party room). NYE: "Mone (OKINI☆PARTY'S) Birthday & Countdown 26/27", 17:00–04:30, door ¥1,300+1D, idol/J-pop-leaning (inferred). Nothing posted Dec 28–30 / Jan 1–7. Source: x.com/PUBLICPUBLIC_C/status/2132672533287813443
+- **Spotify O-EAST** (standing live house, no VIP tiers). **Tue Dec 29 23:00 "#1229 Year End Party"**: all-night Japanese hip hop (C.O.S.A., Benjazzy, Campanella, Peterparker69, SIMI LAB/OMSB on 3F), ADV ¥6,800 / door ¥8,000 +2D, ADV sales end Dec 28 23:59, no door if ADV sells out. https://midnighteast.zaiko.io/e/1229-year-end-party-2026 . NYE "MNENYE" 22:00–05:00 is techno/house (Kelly Lee Owens, D.A.N., TRAKS BOYS), ADV ¥6,000: poor fit. Rest of range = idol/rock daytime shows.
+- **ENTER shibuya** (GEMS Jingumae 6F, 6-19-17 Jingumae) = techno/house. NYE "ENTER COUNTDOWN" door ¥2,000 techno. Dec 28–30 techno/psy. Jan 1–7 4th-anniversary run, genres unverified; Jan 3 "LIVING ROOM" (仙人掌, KM, DJ Quietstorm) is Japanese hip hop-adjacent (date shift possible, verify on entershibuya.com/schedule/2027-01/).
+- **Music Bar Lion** (same building, 7F) = small music bar, ¥1,500–2,500 charge. Wed Dec 30 22:00 Riddim Tokyo x AMAPINIGHT (afrobeats/dancehall inferred), ¥2,500. NYE not posted. IG @music_bar_lion.
+- **SALOON** (UNIT B3F, Daikanyama) = small room. NYE is part of the UNIT+SALOON+CIRCUS "Paradise Circus" wristband (ADV ¥5,000 / door ¥6,000); UNIT room has kZm / Skin on Skin (hip hop-ish, unverified genre). Dec 28 indie release party; Jan 5 "ZENN" (genre unknown).
+- **CIRCUS TOKYO**: nothing scheduled Dec 27–Jan 7 except the rejected NYE event. Next: Jan 8 NIMINO; Jan 15 Silent Echo (CAARL, dark DnB, good fit but after trip). No table info; afterzero.jp lists VIP price "要確認".
