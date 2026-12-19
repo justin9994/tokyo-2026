@@ -145,3 +145,8 @@ Best picks:
 - **Wed Jan 6, SHIBUYA DIVE: B PARTY** (Bestted × BANGERS rap live), 18:30 start, ¥5,800+1D; clashes with Kanda Koju 19:30.
 - Nothing found: VUENOS, Ruby Room, Marz, Bijou, SPREAD, Forestlimit (ambient only), Bridge (house). e+ shows no rap concerts in Japan Jan 1–7. Re-check clubasia January and Instagram stories late Dec.
 - Just after trip: Jan 17 CruCast (Disrupta, T-Lex jump-up DnB); Jan 15 Silent Echo at Circus.
+
+## Dec 18 2026: CÉ LA VI Tokyo and Music Bar Lion, Dec 28 – Jan 7
+- **CÉ LA VI** (Tokyu Plaza Shibuya 17–18F). Sky bar/restaurant 11:00–23:00 (last entry 22:00), TableCheck tablecheck.com/shops/celavitokyo/reserve. Club Lounge 22:00–04:00ish, closed Mondays; walk-in, cover Tue–Thu/Sun ¥2,500 men / ¥1,500 women, Fri/Sat/pre-holiday ¥4,500 / ¥2,000 (1 drink incl.). Smart casual, no sportswear/sleeveless for men. VIP min ¥150k weekday / ¥300k weekend. No 年末年始 closure notice found (unverified): +81-3-5422-3137.
+  - Tue Dec 29 GORDO (house) ¥5,000/¥3,000. Wed Dec 30 DADA Club Tour (rapper) ¥3,000 — https://whereto.party/events/dada-club-tour-2026. Dec 31 NYE w/ HAYLA ¥6,000/¥5,000. Jan 1–7: regular nights, no DJs listed.
+- **Music Bar Lion** (GEMS Jingumae 7F): Dec 28 Milk&Honey (soul/R&B?, ¥2,000/¥3,000 after 24:00); Dec 29 "ANTI XXX" unverified; Dec 30 Riddim Tokyo x AMAPINIGHT ¥2,500. Nothing posted Dec 31–Jan 7; their posts go up ~3 weeks ahead, re-check IG @music_bar_lion Dec 20–25.
