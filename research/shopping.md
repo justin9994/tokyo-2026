@@ -78,7 +78,8 @@ Your prompt calls out Ameyoko discount watch shops — this is real (Ameyoko is 
 
 ### Harajuku / Cat Street / Ura-Hara
 - **Kapital, Neighborhood, WTAPS, Human Made, BAPE** — flagship/brand stores are clustered along Cat Street and the backstreets of Ura-Harajuku; Human Made has multiple concept stores (café + store) in the area; BAPE's Harajuku flagship is a long-time anchor. [Exact current addresses UNCONFIRMED this session — did not spend search budget here since these are well-documented, stable flagship locations; recommend a quick address check day-of via Google Maps since brand flagships occasionally relocate].
-- **Beams Harajuku** — one of many Beams locations; Harajuku store is a key stop for curated Japanese + international streetwear/designer mix.
+- **Beams Harajuku** — the original Beams store, 3-24-7 Jingumae (1F–2F), weekdays 12:00–20:00, weekends 11:00–20:00 (Google listing checked Dec 19; holiday hours unconfirmed). Same block: **Beams Plus** (3-25-12, Americana/ivy/workwear), **Beams T**, **Beams Boy**, Beams Harajuku Annex (13:00–20:00). Added Dec 19 after a video showed the in-store range is much deeper than beams.co.jp.
+- **United Tokyo Jingumae** — Tokyo Base's tailored made-in-Japan label (sister of Studious, Public Tokyo). Street store at 6-28-9 Jingumae, 12:00–20:00, Shibuya end of Cat Street. Other Tokyo branches: Lumine Yurakucho (Lumine 1, 6F, 11:00–21:00), Shin-Marunouchi Building 2F (11:00–21:00), Shibuya Scramble Square 7F (10:00–21:00), Lumine Shinjuku 2 4F (men's, 11:00–21:00). Hours from Google listings Dec 19; New Year hours unconfirmed. Added Dec 19, same reason: stores carry more than the website.
 - **Ragtag Harajuku** — major archive/designer resale chain (multiple Tokyo branches; see "archive/designer resale" section below).
 - **Kinji, Chicago (vintage)** — Kinji and Chicago are both well-known Harajuku-area used clothing/vintage chains (Chicago has multiple Tokyo branches including a Harajuku location on Jingumae).
 - **Warehouse & Co.** — heritage Japanese denim/vintage-reproduction brand; check for a Harajuku-area shop (often listed under "Warehouse Harajuku" — see denim section).
@@ -111,7 +112,8 @@ Your prompt calls out Ameyoko discount watch shops — this is real (Ameyoko is 
 
 ### Shinjuku (near your hotel — good base for evenings/quick trips)
 - **Isetan Men's** (Shinjuku) — renowned dedicated men's department store, deep designer + contemporary Japanese menswear.
-- **Beams Japan** — Shinjuku flagship, curated "best of Japan" concept covering craft goods, streetwear, and collabs, popular tourist stop.
+- **Beams Japan** — Shinjuku flagship, 3-32-6 Shinjuku, B1F–5F, 11:00–20:00, curated "best of Japan" concept covering craft goods, streetwear, and collabs, popular tourist stop. Also **Beams Men Shibuya** (1-15-1 Jinnan, 11:00–20:00).
+- **United Tokyo Mens** — Lumine Shinjuku 2, 4F, 11:00–21:00.
 - **Newoman, Lumine (Lumine 1/2/Est)** — station-attached shopping complexes at Shinjuku Station, broad mix of contemporary fashion, cafés, and lifestyle brands.
 - **Marui (0101)** — department store chain, several Shinjuku locations, good mid-range fashion.
 - **Kinokuniya** — major bookstore flagship in Shinjuku (South/main store), useful for art books, magazines, Japanese design/fashion books as souvenirs.
