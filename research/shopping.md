@@ -190,3 +190,10 @@ Your prompt calls out Ameyoko discount watch shops — this is real (Ameyoko is 
 6. **Ameyoko (Ueno) specific discount watch shop names** — not identified; treat as a walk-through/browse stop rather than a pre-planned dealer visit.
 7. **Momotaro Jeans Aoyama closure dates around New Year's** — confirmed closed "New Year's holidays" but exact dates (likely Dec 31–Jan 3ish) not pinned down; call ahead if visiting that window.
 8. Several Harajuku/Aoyama flagship addresses (Kapital, Neighborhood, WTAPS, Human Made, BAPE, CDG, Issey Miyake, Yohji Yamamoto, Undercover, Sacai, Prada Aoyama, visvim) were not re-verified this session since they are long-established, well-documented flagships — but always spot-check hours for late-Dec/New Year closures before finalizing a walking route.
+
+## Dec 18 2026: knife and pillow New Year hours (verify again ~Dec 26–28)
+- Kama-Asa (Kappabashi): CLOSED Dec 28–Jan 5 (official notice); reopens Jan 6. Kamata Hakensha: 2026-27 notice not posted; last year closed Dec 28–Jan 4. Free hand engraving ~3 min. Tsubaya: unverified.
+- Aritsugu Tsukiji: OPEN Dec 29 & 30, CLOSED Dec 31 (official December notice, aritsugu.jp). 6:00–15:00. Tsukiji Masamoto: likely open Dec 29, unverified.
+- Kiya Nihonbashi (Coredo Muromachi): open every day except Jan 1 (and mall inspection days).
+- Nihonbashi Nishikawa (1-4-1 Nihonbashi B1F, exit C2): 11:00–20:00; Dec 31 11:00–18:00; CLOSED Jan 1–2; open Jan 3+. Made-to-measure pillow, no reservation, orders until 17:30, same-day take-home reported.
+- Lofty Makura Kobo Keio Shinjuku 6F (03-5321-8322): online booking 2+ days ahead; Keio closed Jan 1.
