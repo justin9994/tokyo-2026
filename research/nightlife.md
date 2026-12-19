@@ -128,7 +128,20 @@ None of these five publish VIP table / bottle pricing anywhere (official or rese
 
 - **PUBLIC PUBLIC** (Takara Bldg B1, 1-13-2 Dogenzaka; ~80 cap party room). NYE: "Mone (OKINI☆PARTY'S) Birthday & Countdown 26/27", 17:00–04:30, door ¥1,300+1D, idol/J-pop-leaning (inferred). Nothing posted Dec 28–30 / Jan 1–7. Source: x.com/PUBLICPUBLIC_C/status/2132672533287813443
 - **Spotify O-EAST** (standing live house, no VIP tiers). **Tue Dec 29 23:00 "#1229 Year End Party"**: all-night Japanese hip hop (C.O.S.A., Benjazzy, Campanella, Peterparker69, SIMI LAB/OMSB on 3F), ADV ¥6,800 / door ¥8,000 +2D, ADV sales end Dec 28 23:59, no door if ADV sells out. https://midnighteast.zaiko.io/e/1229-year-end-party-2026 . NYE "MNENYE" 22:00–05:00 is techno/house (Kelly Lee Owens, D.A.N., TRAKS BOYS), ADV ¥6,000: poor fit. Rest of range = idol/rock daytime shows.
-- **ENTER shibuya** (GEMS Jingumae 6F, 6-19-17 Jingumae) = techno/house. NYE "ENTER COUNTDOWN" door ¥2,000 techno. Dec 28–30 techno/psy. Jan 1–7 4th-anniversary run, genres unverified; Jan 3 "LIVING ROOM" (仙人掌, KM, DJ Quietstorm) is Japanese hip hop-adjacent (date shift possible, verify on entershibuya.com/schedule/2027-01/).
+- **ENTER shibuya** (GEMS Jingumae 6F, 6-19-17 Jingumae) = techno/house. NYE "ENTER COUNTDOWN" door ¥2,000 techno. Dec 28–30 techno/psy. Jan 1–7 4th-anniversary run, genres unverified; CORRECTION: the "LIVING ROOM" hip hop night was Dec 3 2026, not Jan 3; ENTER Jan 2027 shows only Jan 29 "Substrata".
 - **Music Bar Lion** (same building, 7F) = small music bar, ¥1,500–2,500 charge. Wed Dec 30 22:00 Riddim Tokyo x AMAPINIGHT (afrobeats/dancehall inferred), ¥2,500. NYE not posted. IG @music_bar_lion.
 - **SALOON** (UNIT B3F, Daikanyama) = small room. NYE is part of the UNIT+SALOON+CIRCUS "Paradise Circus" wristband (ADV ¥5,000 / door ¥6,000); UNIT room has kZm / Skin on Skin (hip hop-ish, unverified genre). Dec 28 indie release party; Jan 5 "ZENN" (genre unknown).
 - **CIRCUS TOKYO**: nothing scheduled Dec 27–Jan 7 except the rejected NYE event. Next: Jan 8 NIMINO; Jan 15 Silent Echo (CAARL, dark DnB, good fit but after trip). No table info; afterzero.jp lists VIP price "要確認".
+
+## Dec 18 2026: local Japanese hip hop and heavy bass, Dec 29 – Jan 7
+**Bottom line:** the window is thin. Clubs mostly go dark or stay unposted Jan 1–7; no dubstep/riddim/heavy DnB night anywhere except Circus/UNIT NYE.
+
+Best picks:
+- **Wed Dec 30, clubasia (Shibuya, 1-8 Maruyamacho): EXODUS × 4SOME**, 23:00–05:00, Japanese hip hop, 3 floors ~25 DJs (FUJI TRILL, SpiderWeb, DJ KOTARO, KUROMAKU), live tattoo/paint. ADV ¥3,000+1D / door ¥3,500+1D. https://cultureofasia.zaiko.io/e/exodus-4some · https://ra.co/events/2609265
+- **Wed Dec 30, ZUBAR (Magome, Ota-ku): Low Beat Circle**, hip hop/DnB bar night 18:00–24:00, ¥500. Casual, far-ish. https://djeventsearch.com/en/event/2026-12-30-zubar-low-beat-circle/
+- **Dec 31 clubasia COUNTDOWN 26/27**, open 21:00: main floor electronic/pop (DÉ DÉ MOUSE, lilbesh ramko, SEKITOVA), 2F EXODUS hip hop crew + FUJI TRILL. Price not posted. https://clubasia.jp/en/events/club-asia-countdown-26-27
+- **Dec 31 UNIT (Paradise Circus wristband, ADV ¥5,000)**: kZm, Skin On Skin, JAEL, Riko Dan, MC Yallah — grime/bass/hip hop room. https://ra.co/events/2594580
+- **Harlem (Shibuya)**: hip hop/R&B club, but its Dec 30 (PLAYAZ CLUB), Dec 31 (ECLECTIQUE), Jan 2 (MONSTER, tables ~¥98k), Jan 3/5/6/7 nights are all "ALL MIX" with no lineup; hip hop unverified. Tables ~¥40k on weeknights. https://club-port.com/jpn/harlem/search-event/
+- **Wed Jan 6, SHIBUYA DIVE: B PARTY** (Bestted × BANGERS rap live), 18:30 start, ¥5,800+1D; clashes with Kanda Koju 19:30.
+- Nothing found: VUENOS, Ruby Room, Marz, Bijou, SPREAD, Forestlimit (ambient only), Bridge (house). e+ shows no rap concerts in Japan Jan 1–7. Re-check clubasia January and Instagram stories late Dec.
+- Just after trip: Jan 17 CruCast (Disrupta, T-Lex jump-up DnB); Jan 15 Silent Echo at Circus.
